@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <h2>AI Chat</h2>
+
+            <button id="newChatBtn">+ New Chat</button>
+
+            <h3>Chat Sessions</h3>
+            <div id="sessionList"></div>
+
+            <div class="settings">
+                <h3>Settings</h3>
+                <label for="apiKey">API Key</label>
+                <input id="apiKey" type="password"
+                       placeholder="Enter API key">
+                <button id="saveKeyBtn">Save API Key</button>
+                <p id="settingsStatus"></p>
+            </div>
+        </aside>
+
+        <main class="chat-area">
+            <header>
+                <h2>AI Assistant</h2>
+                <span id="status">Ready</span>
+            </header>
+
+            <div id="messages" class="messages">
+                <div class="welcome">
+                    <h2>Welcome to AI Chat!</h2>
+                    <p>Ask me anything to get started.</p>
+                </div>
+            </div>
+
+            <div id="errorMessage" class="error"></div>
+
+            <form id="chatForm">
+                <input id="messageInput"
+                       type="text"
+                       placeholder="Type your message..."
+                       required>
+                <button id="sendBtn" type="submit">Send</button>
+            </form>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
